@@ -41,4 +41,4 @@ jobs:
       - uses: sbt/setup-sbt@9491e4c02f17d1c7117b88ca1d882a6eb61c1895 # v1.6.1
 
       - name: Version check
-        run: sbt "project cucumberScala; versionPolicyCheck"
+        run: sbt --server "project cucumberScala; versionPolicyCheck"
